@@ -29,7 +29,7 @@
     let text = (I18N.strings && I18N.strings[key]) || key;
     if (vars) {
       text = text.replace(/\{(\w+)\}/g, (match, name) => (
-        Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match
+        Object.prototype.hasOwnProperty.call(vars, name) ? esc(String(vars[name])) : match
       ));
     }
     return text;
