@@ -1,3 +1,5 @@
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
+
 # Verify
 
 **Project facts (2026-11-25):** version **0.2.0** · Python 3.11+ server-rendered app + SQLite · 18 unittest tests · MIT licensed.
