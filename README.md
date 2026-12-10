@@ -1,6 +1,6 @@
-> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
-
 # Verify
+
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
 
 **Project facts (2026-11-25):** version **0.2.0** · Python 3.11+ server-rendered app + SQLite · 18 unittest tests · MIT licensed.
 
@@ -15,6 +15,10 @@ before relying on it.
 Verify is a web app for **mutual verification between people in a call**. Two authenticated people join a short session, see each other’s identity and assurance level, and each reads their **own** code aloud for the other to enter and verify. The result is an integrity-protected receipt.
 
 It sits behind an existing secure proxy. The app has no password login of its own, but it still enforces authorization, session security, CSRF, rate limits, audit, and privacy.
+
+<img src="docs/verify.svg" alt="Verify icon" width="96" height="96">
+
+[![blog.bergling.net](https://img.shields.io/badge/blog-blog.bergling.net-21759b?logo=wordpress&logoColor=white)](https://blog.bergling.net)
 
 ---
 
@@ -405,7 +409,6 @@ The product name is now **Verify**. It is a common English/Swedish word, so trad
 - [Threat model](docs/threat-model.md)
 - [Naming](docs/naming.md)
 - [Deployment](docs/deployment.md)
-
 
 ## AI assistance
 
