@@ -14,7 +14,8 @@ RUN groupadd --system app \
 
 COPY requirements.txt ./
 RUN pip install --no-cache-dir --upgrade setuptools==84.2.1 \
-    && pip install --no-cache-dir -r requirements.txt
+    && pip install --no-cache-dir -r requirements.txt \
+    && rm -f /usr/local/lib/python3.14/ensurepip/_bundled/setuptools-*.whl
 
 COPY app ./app
 
